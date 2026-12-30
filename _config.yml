@@ -1,0 +1,27 @@
+title: Levi Starrett - Resume
+
+# Name of the PDF written next to index.html (see _plugins/pdf.rb)
+pdf: levi-starrett-resume.pdf
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+# index.md has no front matter, so it stays plain Markdown
+defaults:
+  - scope:
+      path: index.md
+    values:
+      layout: resume
+
+kramdown:
+  input: GFM
+  # leave fenced blocks as <pre><code class="language-..."> so the theme
+  # can style the right-aligned date/location blocks
+  syntax_highlighter_opts:
+    disable: true
+
+optional_front_matter:
+  remove_originals: true
