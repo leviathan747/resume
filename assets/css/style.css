@@ -631,15 +631,18 @@ h3 {
   color: #750003;
 }
 h3 + p,
-h3 ~ ul {
+.keep-together > ul {
   margin: 0.2em 0 1.2em;
   padding: 0;
   display: block;
   font-size: 1em;
   line-height: 1.5;
 }
-h3 ~ ul {
+.keep-together > ul {
   padding-left: 1.5em;
+}
+h3 + h4 {
+  margin-top: 0.6em;
 }
 h4 {
   font-size: 1.5em;
@@ -925,6 +928,10 @@ dl em {
   }
   body h3 {
     font-style: normal;
+  }
+  body .keep-together {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
   body blockquote {
     top: 0;
