@@ -1,5 +1,7 @@
 # Levi Starrett
+
 ## Software Engineer
+>
 > [leviathan747.github.io](https://leviathan747.github.io)
 > [levi@roxsoftware.com](mailto:levi@roxsoftware.com)
 > +1 (765) 532-4829
@@ -16,8 +18,9 @@ Lafayette, IN
 Jan 2016 - Apr 2019
 Mar 2022 - present
 ```
+
 **One Fact, Inc ([onefact.net](http://onefact.net))**  
-_Software Engineer, Software Architect_
+_Software Engineer, Software Architect, test_
 
 - Lead the One Fact engineering team in developing xtUML modeling and code
   generation tools
@@ -28,6 +31,7 @@ _Software Engineer, Software Architect_
 Lafayette, IN
 Aug 2021 - - present
 ```
+
 **Faith Christian School ([faithlafayette.org](https://www.faithlafayette.org/school))**  
 _Mathematics Teacher_
 
@@ -37,6 +41,7 @@ _Mathematics Teacher_
 Lafayette, IN
 Apr 2019 - present
 ```
+
 **Brooklyn, LLC (self-employed)**  
 _Contract Software Engineer, Consultant_
 
@@ -47,6 +52,7 @@ _Contract Software Engineer, Consultant_
 Wolcott, IN
 Apr 2019 - Aug 2021
 ```
+
 **Rogo Ag, LLC ([rogoag.com](https://rogoag.com))**  
 _Software Engineer, Engineering Manager_
 
@@ -69,9 +75,9 @@ _Software Engineer, Engineering Manager_
 #### Projects/Contributions
 
 - Ciera model compiler ([ciera.io](https://ciera.io))
-  * Author of the Ciera model compiler designed to generate complete code for
+  - Author of the Ciera model compiler designed to generate complete code for
     xtUML and MASL applications
-  * The compiler open source and is currently in use in enterprise applications
+  - The compiler open source and is currently in use in enterprise applications
 - Church Member (Faith Church of Lafayette)
 
 ------
@@ -96,22 +102,22 @@ _Software Engineer, Engineering Manager_
 #### Leadership
 
 - Engineering manager (Rogo)
-  * Led a team of 8 engineers to define priorities and desired results and to
+  - Led a team of 8 engineers to define priorities and desired results and to
     foster accountability
-  * Mix of mechanical engineering, electrical engineering, software enginnering
+  - Mix of mechanical engineering, electrical engineering, software enginnering
     team members, including working with external contractors
-  * Like to get hands on with the product and team members and "get dirty out
+  - Like to get hands on with the product and team members and "get dirty out
     in the field" to assure quality.
 - Engineering project lead at One Fact (Project Primus)
-  * Drove requirements specification, prototyping and proposals
-  * Performed in depth analysis and provided sizing estimates for work contract
-  * Designed and implemented features and test cases to satify the requirements
+  - Drove requirements specification, prototyping and proposals
+  - Performed in depth analysis and provided sizing estimates for work contract
+  - Designed and implemented features and test cases to satify the requirements
     specification
-  * Worked on a delivery schedule and communicated with customers
+  - Worked on a delivery schedule and communicated with customers
 - Undergrad Lecturer for Purdue CS 193 Tools course
-  * Primary lecturer for CS 193 Tools at Purdue University (Fall 2015). 400+ students
-  * Cover topics such as linux, bash, vim, git, eclipse, debugging, etc
-  * Developed much of the course material including labs, lecture slides, and demos
+  - Primary lecturer for CS 193 Tools at Purdue University (Fall 2015). 400+ students
+  - Cover topics such as linux, bash, vim, git, eclipse, debugging, etc
+  - Developed much of the course material including labs, lecture slides, and demos
 
 ------
 
@@ -122,6 +128,7 @@ _Software Engineer, Engineering Manager_
 ```right-align
 Dec 2016
 ```
+
 **Bachelor of Science in Computer Science**  
 _focus in Systems and Software Engineering_
 
@@ -136,4 +143,3 @@ _focus in Systems and Software Engineering_
 ### References
 
 Available on request.
-
